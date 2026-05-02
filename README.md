@@ -1,6 +1,6 @@
-# Ì∫Ä Prometheus + Grafana Monitoring Stack
+#  Prometheus + Grafana Monitoring Stack
 
-## Ì≥å Project Overview
+##  Project Overview
 
 This project demonstrates a complete monitoring setup using Prometheus and Grafana inside a Docker environment.
 
@@ -8,7 +8,7 @@ It collects system-level metrics (CPU, memory, disk) and visualizes them through
 
 ---
 
-## Ì∑± Architecture
+##  Architecture
 
 Node Exporter ‚Üí Prometheus ‚Üí Grafana
 
@@ -23,7 +23,7 @@ Node Exporter ‚Üí Prometheus ‚Üí Grafana
 
 ---
 
-## Ì≥ä Features
+##  Features
 
 * Real-time system monitoring
 * CPU, memory, disk dashboards
@@ -32,7 +32,7 @@ Node Exporter ‚Üí Prometheus ‚Üí Grafana
 
 ---
 
-## Ì≥Å Project Structure
+##  Project Structure
 
 ```
 .
@@ -66,13 +66,13 @@ docker-compose up -d
 
 ---
 
-## Ì¥î Alert Example
+##  Alert Example
 
 High CPU alert triggers when usage exceeds 80% for 1 minute.
 
 ---
 
-## Ì∑† Learnings
+##  Learnings
 
 * Docker container orchestration
 * Prometheus scraping and configuration
@@ -82,7 +82,7 @@ High CPU alert triggers when usage exceeds 80% for 1 minute.
 
 ---
 
-## Ì∫Ä Future Improvements
+##  Future Improvements
 
 * Add logging (ELK / Loki)
 * Deploy on cloud (AWS/GCP)
@@ -90,6 +90,6 @@ High CPU alert triggers when usage exceeds 80% for 1 minute.
 
 ---
 
-## Ì±®‚ÄçÌ≤ª Author
+## ‚Äç Author
 
 Kotala Bhanuchander
